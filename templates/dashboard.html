@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-sm-12 text-center"><h1>Who People Contact me</h1></div>
+    </div>
+</div>
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-sm-2"></div>
+        <div class="col-sm-8">
+            <table class="table table-hover">
+  <thead>
+    <tr>
+      <th scope="col">Sr. No.</th>
+      <th scope="col">Name</th>
+      <th scope="col">Email </th>
+      <th scope="col">Mobile</th>
+      <th scope="col">Message</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for a in data %}
+    <tr>
+      <th scope="row">{{ forloop.counter }}</th>
+      <td>{{ a.name }}</td>
+      <td>{{ a.email }}</td>
+      <td>{{ a.mobile }}</td>
+      <td>{{ a.message }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+        </div>
+        <div class="col-sm-2"></div>
+    </div>
+</div>
+
+
+
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-sm-12 text-center"><h1>Who People Registered</h1></div>
+    </div>
+</div>
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-sm-2"></div>
+        <div class="col-sm-8">
+            <table class="table table-hover">
+  <thead>
+    <tr>
+      <th scope="col">Sr. No.</th>
+      <th scope="col">Name</th>
+      <th scope="col">Email </th>
+      <th scope="col">Mobile</th>
+      <th scope="col">Password</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for a in data1 %}
+    <tr>
+      <th scope="row">{{ forloop.counter }}</th>
+      <td>{{ a.name }}</td>
+      <td>{{ a.email }}</td>
+      <td>{{ a.mobile }}</td>
+      <td>{{ a.password }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+        </div>
+        <div class="col-sm-2"></div>
+    </div>
+</div>
+
+
+{#add packages#}
+<div class="container-fluid mt-5">
+    <div class="row">
+        <div class="col-sm-2"></div>
+        <div class="col-sm-8">
+
+
+<div class="signup-container mt-5">
+    <h2 class="text-center">Add packages</h2>
+
+    <form action="../addpackage/" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+      <div class="mb-3">
+        <label for="img" class="form-label">Upload Image</label>
+        <input type="file" class="form-control" name="img" placeholder="Upload Image" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="name" class="form-label">Image Name</label>
+        <input type="text" class="form-control" name="name" placeholder="Image name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="mobile" class="form-label">Image Details</label>
+        <input type="text" class="form-control" name="desc" placeholder="image details" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="price" class="form-label">Image price</label>
+        <input type="number" class="form-control" name="price" placeholder="Enter price" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Upload packages</button>
+    </form>
+
+
+  </div>
+
+</div>
+        <div class="col-sm-2"></div>
+    </div>
+</div>
+
+</body>
+</html>

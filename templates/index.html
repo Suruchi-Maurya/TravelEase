@@ -1,0 +1,585 @@
+<html>
+    <head>
+        {% load static %}
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>YatraYug</title>
+
+        <link rel="stylesheet" href="{% static 'style.css' %}">
+
+        <!-- Bootstrap Link  -->
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+        <!-- Bootstrap Link -->
+
+       <!-- Font Awesome Cdn -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- Font-Awesome Cdn -->
+    </head>
+    <body>
+
+
+        <!-- Navbar Start -->
+         <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" id="logo"><span>Yatra</span>Yug</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span><i class="fa-solid fa-bars"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="../">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../book">Book</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="../package">Packages</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="../services">Services</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="../gallery">Gallery</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="../about">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="../contact">Contact Us</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="../signup">Sign Up</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="../loginn">Login</a>
+        </li>
+       
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+   <!-- Navbar End -->
+
+
+   <!-- Home Section Start -->
+<div class="home">
+    <div class="content">
+        <h5>Welcome To World</h5>
+        <h1>Visit <span class="changecontent"></span></h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae, nisi.</p>
+        <a href="#book">Book Place</a>
+    </div>
+</div>
+
+   <!-- Home Section End -->
+
+
+       
+     <!-- Section Book Start --> 
+     <section class="book" id="book">
+      <div class="container">
+        <div class="main-text">
+          <h1><span>B</span>ook</h1>
+        </div>
+        <div class="row">
+
+          <div class="col-md-6 py-3 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\Travel-Agency-bt-Blog.jpeg' %}" alt="">
+            </div>
+          </div>
+          <div class="col-md-6 py-3 py-md-0">
+            <form action="#">
+
+
+
+              <input type="text" class="form-control" placeholder="where To" required><br>
+
+               <input type="text" class="form-control" placeholder="How Many" required><br>
+
+             <input type="date" class="form-control" placeholder="Arrivals" required><br>
+
+             <input type="date" class="form-control" placeholder="Leaving" required><br>
+             <textarea class="form-control" rows="5" name="text" placeholder="Enter Your Name & Details"></textarea><br>
+             <input type="submit" value="Book Now" class="submit" required>
+
+
+
+
+
+
+
+
+
+
+
+            </form>
+          </div>
+        </div>
+      </div>
+     </section>
+    
+
+
+
+
+
+
+
+
+
+      <!-- Section  Book End --> 
+
+
+
+
+        <!-- Section Packages Start -->
+{#      <section class="packages" id="packages">#}
+        <div class="container">
+          <div class="main-txt">
+            <h1><span>p</span>ackages</h1>
+          </div>
+{##}
+{#          <div class="row" style="margin-top: 30px;">#}
+{##}
+{#            <div class="col-sm-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\uk2.jpeg' %}" alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>United Kingdom</h3>#}
+{#                  <p>United Kingdom is an island country spanning an archipelago including Great Britain, located in Western Europe comprising England, Scotland, Wales, and Northern Ireland.</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$500</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{##}
+{#              <div class="col-sm-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\france2.jpeg '%}" alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>France</h3>#}
+{#                  <p>France is a diverse country located in Western Europe known for its rich history, art, cuisine, and architecture. It boasts of famous landmarks such as the Eiffel Tower, the Louvre Museum, and the Palace of Versailles. The country is also famous for its picturesque countryside, with rolling hills, vineyards, and quaint villages.</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$1000</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{##}
+{##}
+{##}
+{##}
+{#             <div class="col-sm-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\Germany.jpeg' %}" alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>Germany</h3>#}
+{#                  <p>Germany is a highly developed country with the largest national economy in Europe and the third-largest in the world by nominal GDP. It is a leading exporter and importer, known for its strong industrial, scientific, and technological sectors. Germany is a federal parliamentary republic, a founding member of the European Union, and a significant player in international organizations. #}
+{#</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$2000</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{#          #}
+{#          #}
+{#          #}
+{#          </div>#}
+{##}
+{##}
+{# #}
+{#          #}
+{#          #}
+{#      </div>#}
+
+{# <div class="container-fluid">#}
+{#  <div class="container">#}
+{#          <div class="row" style="margin-top: 30px;">#}
+{##}
+{#            <div class="col-md-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\italy.jpeg' %} "alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>Italy</h3>#}
+{#                  <p>The history of Italy goes back to numerous Italic peoples—notably including the ancient Romans, who conquered the Mediterranean world during the Roman Republic and ruled it for centuries during the Roman Empire.</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$3000</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{##}
+{#              <div class="col-md-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\india.jpeg' %}" alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>India</h3>#}
+{#                  <p>India of the ages is not dead nor has She spoken her last creative word; She lives and has still something to do for herself and the human peoples. And that which must seek now to awake is not an Anglicized oriental people, docile pupil of the West and doomed to repeat the cycle of the Occident's success and failure, but still the ancient immemorial Shakti recovering Her deepest self, lifting Her head higher toward the supreme source of light and strength and turning to discover the complete meaning and a vaster form of her Dharma.</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$4000</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{##}
+{##}
+{##}
+{##}
+{#             <div class="col-md-4 py-3 py-md-0">#}
+{##}
+{#              <div class="card">#}
+{#                <img src="{% static 'Image\spain.jpeg' %}" alt="">#}
+{#                <div class="card-body">#}
+{#                  <h3>Spain</h3>#}
+{#                  <p> Spain, officially the Kingdom of Spain (Reino de España), is a transcontinental country mostly located in Europe. Its continental European territory is situated on the Iberian Peninsula. Its territory also includes two archipelagoes: the Canary Islands off the coast of Africa, and the Balearic Islands in the Mediterranean Sea. The African enclaves of Ceuta, Melilla, and Peñón de Vélez de la Gomera make Spain the only European country to have a physical border with an African country (Morocco). Several small islands in the Alboran Sea are also part of Spanish territory.</p>#}
+{#                  <div class="star">#}
+{#                    <i class="fa-solid fa-star checked"></i>#}
+{#                     <i class="fa-solid fa-star checked"></i>#}
+{#                      <i class="fa-solid fa-star checked"></i>#}
+{#                       <i class="fa-solid fa-star "></i>#}
+{#                        <i class="fa-solid fa-star "></i>#}
+{#                  </div>#}
+{#                  <h6>Price: <strong>$5000</strong></h6>#}
+{#                  <a href="#book">Book Now</a>#}
+{#                </div>#}
+{#              </div>#}
+{#            </div>#}
+{#          #}
+{#          #}
+{#          #}
+{#          </div>#}
+{##}
+{#  </div>#}
+{# </div>#}
+{##}
+{# #}
+{#          #}
+{#          #}
+{#      </div>#}
+{##}
+{#        #}
+{##}
+{##}
+{#      </div>#}
+{#      </section>#}
+
+{#        abhay start#}
+
+        <div class="container-fluid">
+            <div class="row">
+                {% for s in data %}
+                     <div class="col-sm-4 my-2">
+                          <div class="card">
+                    <img src="{{ s.image.url }}" alt="HELLOW">
+                    <div class="card-body">
+                      <h3>{{ s.name }}</h3>
+                      <p>{{ s.details }}</p>
+                      <div class="star">
+                        <i class="fa-solid fa-star checked"></i>
+                         <i class="fa-solid fa-star checked"></i>
+                          <i class="fa-solid fa-star checked"></i>
+                           <i class="fa-solid fa-star checked"></i>
+                            <i class="fa-solid fa-star checked"></i>
+                      </div>
+                      <h6>Price: <strong>₹{{ s.price }}</strong></h6>
+                      <a href="#book">Book Now</a>
+                    </div>
+                  </div>
+                     </div>
+                {% endfor %}
+            </div>
+        </div>
+
+
+{#        abhay end#}
+
+
+    <!-- Section Packages End -->
+
+
+
+
+    <!--  Section Services  start -->
+
+    <section class="services" id="services">
+      <div class="container">
+
+
+        <div class="main-txt">
+          <h1><span>S</span>ervices</h1>
+        </div>
+        <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-hotel"></i>
+            <div class="card-body">
+              <h3>Affordable Hotel</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+
+
+
+
+           <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-utensils"></i>
+            <div class="card-body">
+              <h3>Food & Drinks</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+
+
+           <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-bullhorn"></i>
+            <div class="card-body">
+              <h3>Safty Guide</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+        
+        
+        
+        
+        
+        
+     </div>
+
+
+
+      <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-globe-asia"></i>
+            <div class="card-body">
+              <h3>Around The World</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+
+
+
+
+           <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-plane"></i>
+            <div class="card-body">
+              <h3>Fastest Travel</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+
+
+           <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-hiking"></i>
+            <div class="card-body">
+              <h3>Adventures</h3>
+              <p>Lorem ipsum dolor sit amet consecteatuer adipiscing elit. Distinctio, excepturi</p>
+             </div>
+            </div>
+          </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        </div>
+       </div>
+    </section>
+
+     <!--  Section Services  End -->
+
+
+
+
+     <!-- Section Gallery Start -->
+     
+     <section class="gallery" id="gallery">
+      <div class="container">
+
+        <div class="main-txt">
+          <h1><span>G</span>allary</h1>
+        </div>
+        <div class="row" style="margin-top: 30px;">
+          <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\rajsthanpic.jpeg' %}" alt="" height="230px">
+            </div>
+          </div>
+
+           <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\spainimg.jpg' %}" alt="" height="230px">
+            </div>
+          </div>
+
+           <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\g.jpeg' %}" alt="" height="230px">
+            </div>
+          </div>
+        </div>
+
+          <div class="row" style="margin-top: 30px;">
+          <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\hiii.jpeg' %}" alt="" height="230px">
+            </div>
+          </div>
+
+           <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\jaipur.jpeg' %}" alt="" height="230px">
+            </div>
+          </div>
+
+           <div class="col-md-4 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\england.jpeg' %}" alt="" height="230px">
+            </div>
+          </div>
+        </div>
+
+       </div>
+     </section>
+    <!-- Section Gallery End -->
+
+    <!-- About Start -->
+         
+
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="main-tet">
+          <h1 class="text-center"> About <span>Us</span></h1>
+        </div>
+
+        <div class="row" style="margin-top: 50px;">
+          <div class="col-md-6 py-3 py-md-0">
+            <div class="card">
+              <img src="{% static 'Image\world.jpeg' %}" alt="">
+            </div>
+          </div>
+
+          <div class="col-md-6 py-3 py-md-0">
+            <h2>How To Travel Aggency Work</h2>
+            <p>Travel, the exhilarating journey of exploration and adventure, beckons wanderlust souls from every corner of the globe. It is the art of embarking on expeditions to discover new places, cultures, and experiences. Words to describe travel encompass a vibrant spectrum, ranging from “wanderlust,” the insatiable desire to wander, to “serendipity,” the joy of stumbling upon unexpected treasures. These words not only encapsulate the essence of travel but also ignite the flames of curiosity, inspiring travelers to set forth on new escapades and create cherished memories along the way. </p>
+            <button id="about-btn">Read More....</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+   <!--  About End -->
+
+
+
+
+
+
+
+   <!-- Footer Start -->
+
+    <footer id="footer">
+      <h1><Span>T</Span>ravel</h1>
+      <p>Lorem ipsum dolor, sit amet consecteatuer adipiscing elit. Temporibus fugiat,ipus quos nulla qui alias.</p>
+      <div class="social-links footer2">
+       <i class="fa-brands fa-twitter"></i>
+       <i class="fa-brands fa-facebook"></i>
+       <i class="fa-brands fa-instagram"></i> 
+       <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-pinterest-p"></i>
+
+      </div>
+
+      <div class="credit">
+        <p>Designed By <a href="#">Welcome to Travel aggency</a></p>
+        </div>
+        <div class="copyright">
+          <p>&copyright travel . All Rights Reserved</p>
+        </div>
+    </footer>
+   <!-- Footer End -->
+
+
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    </body>
+</html>

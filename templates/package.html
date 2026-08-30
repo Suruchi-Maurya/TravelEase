@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     {% load static %}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YatraYug Agency Packages</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f0f8ff;
+      color: #333;
+    }
+
+    header {
+      background: #0096c7;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+    }
+
+    .packages {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      color: #0077b6;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #023e8a;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background: #00b4d8;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #0077b6;
+    }
+
+    @media (max-width: 768px) {
+      .packages {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explore Our YatraYug Packages</h1>
+  </header>
+
+  <section class="packages">
+    <!-- Package 1 -->
+
+     <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\parisimg.jpeg' %}" alt="Paris">
+      <div class="card-content">
+        <h3>Paris Delight</h3>
+        <p>5 Nights in Paris with city tours, cruise, and Eiffel Tower visit.</p>
+        <div class="price">₹55,000</div>
+        <button class="btn" onclick="bookNow('Paris Delight')">Book Now</button>
+      </div>
+    </div>
+    </div>
+     </div>
+
+    <!-- Package 2 -->
+ <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+  <div class="card">
+      <img src="{% static 'Image\maldives beach.jpeg' %}" alt="Maldives">
+      <div class="card-content">
+        <h3>Maldives Escape</h3>
+        <p>Luxury stay in Maldives with island hopping and water activities.</p>
+        <div class="price">₹70,000</div>
+        <button class="btn" onclick="bookNow('Maldives Escape')">Book Now</button>
+      </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- Package 3 -->
+      <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\Goa.jpeg' %}" alt="Goa">
+      <div class="card-content">
+        <h3>Goa Fun Trip</h3>
+        <p>3 Nights in Goa with beach fun, parties, and local sightseeing.</p>
+        <div class="price">₹25,000</div>
+        <button class="btn" onclick="bookNow('Goa Fun Trip')">Book Now</button>
+      </div>
+    </div>
+        </div>
+</div>
+
+
+    
+</div>
+
+
+
+<!-- package 4 -->
+
+  <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\switzerland.jpeg' %}" alt="Switzerland">
+      <div class="card-content">
+        <h3>Switzerland Fun Trip</h3>
+        <p>3 Nights in Switzerland with beach fun, parties, and local sightseeing.</p>
+        <div class="price">₹30,000</div>
+        <button class="btn" onclick="bookNow('Switzerland Fun Trip')">Book Now</button>
+      </div>
+    </div>
+        </div>
+</div>
+
+
+    
+</div>
+    <!-- Package 5 -->
+      <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\OIP.jpeg' %}" alt="UK">
+      <div class="card-content">
+        <h3>UK Fun Trip</h3>
+        <p>3 Nights in UK with beach fun, parties, and local sightseeing</p>
+        <div class="price">₹35,000</div>
+        <button class="btn" onclick="bookNow('UK Fun Trip')">Book Now</button>
+      </div>
+    </div>
+    
+    </div>
+    </div>
+
+
+
+      <!-- Package 6 -->
+      <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\Newzealand.jpg' %}" alt="Newzealand">
+      <div class="card-content">
+        <h3>Newzealand</h3>
+        <p>3 Nights in Newzealand with beach fun, parties, and local sightseeing.</p>
+        <div class="price">₹55,000</div>
+        <button class="btn" onclick="bookNow('Newzealand Fun Trip')">Book Now</button>
+      </div>
+    </div>
+    
+    </div>
+    </div>
+       
+    <!-- package 7 -->
+ <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\canada.jpg' %}" alt="Canada">
+      <div class="card-content">
+        <h3>canada</h3>
+        <p>3 Nights in canada with beach fun, parties, and local sightseeing.</p>
+        <div class="price">₹45,000</div>
+        <button class="btn" onclick="bookNow('Canada Fun Trip')">Book Now</button>
+      </div>
+    </div>
+    
+    </div>
+    </div>
+
+
+      <!-- Package 8 -->
+
+    <div class="row" style="margin-top: 30px;">
+        <div class="col-md-4 py-3 py-md-0">
+    <div class="card">
+      <img src="{% static 'Image\Brazil.jpeg' %}" alt="Brazil">
+      <div class="card-content">
+        <h3>Brazil Fun Trip</h3>
+        <p>3 Nights in Brazil with beach fun, parties, and local sightseeing.</p>
+        <div class="price">₹50,000</div>
+        <button class="btn" onclick="bookNow('Brazil Fun Trip')">Book Now</button>
+      </div>
+    </div>
+    
+    </div>
+    </div>
+
+
+
+
+
+  </section>
+
+  <script>
+    function bookNow(packageName) {
+      alert("You have selected the package: " + packageName + "\nWe will contact you soon!");
+    }
+  </script>
+
+</body>
+</html>

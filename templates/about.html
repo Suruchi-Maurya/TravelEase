@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - YatraYug Travel Agency</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 20px;
+      background-color: #fff;
+    }
+
+    .about-image {
+      flex: 1;
+      min-width: 300px;
+      max-width: 500px;
+      padding: 20px;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+      max-width: 600px;
+      padding: 20px;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      color: #0d6efd;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="about-section">
+    <div class="about-image">
+      <img src="{% static 'Image\about-image.jpg' %}" alt="Travel Image">
+    </div>
+    <div class="about-text">
+      <h2>About Our  YatraYug Travel Agency</h2>
+      <p>
+        Welcome to DreamGo Travels! We are a dedicated team of travel experts who believe in making your vacation unforgettable. From exotic beach getaways to mountain adventures, we customize every trip just for you.
+        <br><br>
+        Our mission is to provide affordable and reliable travel experiences around the world with top-class service. Start your journey with us today!
+      </p>
+    
+    </div>
+  </section>
+</body>
+</html>
