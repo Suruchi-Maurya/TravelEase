@@ -4,7 +4,7 @@
      {% load static %}
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Travel Agency Contact Form</title>
+  <title>Contact Us — YatraYug</title>
   <style>
     * {
       margin: 0;
@@ -14,7 +14,7 @@
     }
 
     body {
-      background: url({% static 'Image\contactus.jpg' %}) no-repeat center center/cover;
+      background: url({% static 'image/contactus.jpg' %}) no-repeat center center/cover;
       height: 100vh;
       display: flex;
       align-items: center;
@@ -80,22 +80,24 @@
 <body>
   <div class="container">
     <div class="form-img">
-      <img src="{% static 'Image\icon-contact-us-22.jpg' %}" alt="Contact Icon">
+      <img src="{% static 'image/icon-contact-us-22.jpg' %}" alt="Contact Icon">
     </div>
     <h2>Contact Us</h2>
     <form action="../contactcode/" method="post">
-        {% csrf_token %}
+      {% csrf_token %}
+
       <label for="name">Full Name</label>
       <input type="text" name="name" placeholder="Enter your name" required>
 
       <label for="email">Email Address</label>
       <input type="email" name="email" placeholder="Enter your email" required>
 
-      <label for="phone">Phone Number</label>
-      <input type="number" name="mobile" placeholder="Enter your number">
+      <label for="mobile">Phone Number</label>
+      <!-- type="tel" preserves leading zeros and country codes -->
+      <input type="tel" name="mobile" placeholder="+91 98765 43210" pattern="[0-9+\-\s]{7,15}">
 
       <label for="message">Message</label>
-      <textarea name="message" rows="4" placeholder="Your message"></textarea>
+      <textarea name="message" rows="4" placeholder="Your message" required></textarea>
 
       <input type="submit" value="Send Message">
     </form>
